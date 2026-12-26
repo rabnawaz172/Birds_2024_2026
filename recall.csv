@@ -1,0 +1,5 @@
+Model,Recall (%)
+EfficientNet,92.86
+ViT,99.37
+CNN,96.23
+MobileNet,98.06
